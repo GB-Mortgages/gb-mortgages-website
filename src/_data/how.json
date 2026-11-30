@@ -22,5 +22,32 @@
       "title": "A lending partner in your team to get it sorted ",
       "text": "I won't hand you a list of options and leave you to it. I make the case, push where there's a sensible path, say so when something isn't possible, and stay involved as your plans change to see the deal through."
     }
+  ],
+  "process_title": "6 step process",
+  "process": [
+    {
+      "title": "Getting started",
+      "text": "You get the disclosure statement up front, and we agree what the advice will cover."
+    },
+    {
+      "title": "Your story, once",
+      "text": "Your goals, your timeline and the whole lending position: business, home and investment. You tell it once."
+    },
+    {
+      "title": "Working through the numbers",
+      "text": "Your options, tested against your plans, including what happens if rates or income change."
+    },
+    {
+      "title": "The recommendation",
+      "text": "The lender, the structure, and the mix of fixed and floating, explained in plain language."
+    },
+    {
+      "title": "Making the case",
+      "text": "Your application goes to the lender prepared, in the terms they assess it by. Then the paperwork, through to settlement."
+    },
+    {
+      "title": "Staying across it",
+      "text": "Reviews as your plans, rates and the market change. A fixed term ending, a new property, a growing business: your lending keeps up."
+    }
   ]
 }

@@ -23,7 +23,34 @@
       "Prepare the numbers and make your best case to the right lender",
       "Keep things moving and tell you what happens next"
     ],
-    "button": "Talk through your next move"
+    "button": "Talk through your next move",
+    "services_title": "Services available",
+    "services": [
+      {
+        "title": "Buying a business",
+        "text": "Lending to buy an existing business, prepared before it reaches a lender."
+      },
+      {
+        "title": "Commercial property",
+        "text": "Lending for premises you work from or lease out."
+      },
+      {
+        "title": "Cashflow review",
+        "text": "How the business is funded, and whether that still suits it."
+      },
+      {
+        "title": "Business lending",
+        "text": "To start the business, or to back it through growth and lean months."
+      },
+      {
+        "title": "Vehicles and equipment",
+        "text": "Finance for fleet upgrades and the machinery the work needs."
+      },
+      {
+        "title": "Property development",
+        "text": "Lending for development projects, staged with the build."
+      }
+    ]
   },
   "investors": {
     "title": "Residential property investors",
@@ -42,6 +69,37 @@
       "Tell you straight what's possible, and what isn't",
       "Bring my own property experience, not just the lender's view"
     ],
-    "button": "Plan your next purchase"
+    "button": "Plan your next purchase",
+    "services_title": "Services available",
+    "services": [
+      {
+        "title": "Refinancing and moving",
+        "text": "Your options when you want a better rate or a new home, and a recommendation on what fits."
+      },
+      {
+        "title": "Investment property",
+        "text": "The right structure for your next property, with guidance at each step."
+      },
+      {
+        "title": "Building",
+        "text": "Lending for a build, whether it's your first home or your fifth."
+      },
+      {
+        "title": "New to New Zealand",
+        "text": "A home loan here when the lending system is new to you."
+      },
+      {
+        "title": "Renovations",
+        "text": "Funding released in stages as the work is done, so the budget holds."
+      },
+      {
+        "title": "Bridging finance",
+        "text": "Covering the gap when you've bought before your current home sells."
+      },
+      {
+        "title": "Refixing and restructuring",
+        "text": "A new rate or structure when your circumstances or the market change."
+      }
+    ]
   }
 }
