@@ -55,7 +55,11 @@
     {
       "name": "Westpac",
       "logo": "",
-      "show": false
+      "show": true
+    },
+    {
+      "show": true,
+      "name": "Kiwibank"
     }
   ]
 }
