@@ -1,6 +1,6 @@
 {
   "show_strip": true,
-  "label": "Lenders I work with",
+  "label": "I work with over 30 lenders",
   "items": [
     {
       "name": "ANZ",
@@ -14,6 +14,15 @@
     },
     {
       "name": "BNZ",
+      "logo": "",
+      "show": true
+    },
+    {
+      "show": true,
+      "name": "Kiwibank"
+    },
+    {
+      "name": "Westpac",
       "logo": "",
       "show": true
     },
@@ -51,15 +60,6 @@
       "name": "Vincent Capital",
       "logo": "",
       "show": true
-    },
-    {
-      "name": "Westpac",
-      "logo": "",
-      "show": true
-    },
-    {
-      "show": true,
-      "name": "Kiwibank"
     }
   ]
 }
