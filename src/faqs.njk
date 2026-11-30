@@ -24,16 +24,8 @@ eleventyComputed:
     {%- for it in f.items %}
     <article id="faq-{{ loop.index }}" class="scroll-mt-24 border-t border-[#D3CCBD] py-10">
       <h2 class="text-2xl font-semibold leading-snug tracking-tight text-[#064530]">{{ it.q }}</h2>
-      <div class="mt-4 space-y-4 text-base leading-relaxed text-[#4F5B53] sm:text-lg">
-        {%- for b in it.a %}
-          {%- if b.ol %}
-        <ol class="list-decimal space-y-3 pl-6">
-          {%- for li in b.ol %}<li>{{ li }}</li>{% endfor %}
-        </ol>
-          {%- else %}
-        <p>{{ b }}</p>
-          {%- endif %}
-        {%- endfor %}
+      <div class="mt-4 space-y-4 text-base leading-relaxed text-[#4F5B53] sm:text-lg [&_ol]:list-decimal [&_ol]:space-y-3 [&_ol]:pl-6 [&_a]:font-medium [&_a]:text-[#064530] [&_a]:underline [&_a]:decoration-[#F2B705] [&_a]:decoration-2 [&_a]:underline-offset-4">
+        {{ it.body | md | safe }}
       </div>
     </article>
     {%- endfor %}
@@ -53,7 +45,7 @@ eleventyComputed:
     {
       "@type": "Question",
       "name": {{ it.q | json | safe }},
-      "acceptedAnswer": { "@type": "Answer", "text": {{ it.plain | json | safe }} }
+      "acceptedAnswer": { "@type": "Answer", "text": {{ (it.body | md | replace("</li>", " ") | striptags | trim) | json | safe }} }
     }{% if not loop.last %},{% endif %}
     {%- endfor %}
   ]
