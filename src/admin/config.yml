@@ -217,7 +217,6 @@ collections:
           - { label: "Small label", name: "eyebrow", widget: "string" }
           - { label: "Heading", name: "heading", widget: "object", fields: *heading }
           - { label: "Intro", name: "intro", widget: "text" }
-          - { label: "Line under your name", name: "contact_line", widget: "string" }
           - { label: "Name field, label", name: "field_name_label", widget: "string" }
           - { label: "Name field, hint text", name: "field_name_placeholder", widget: "string" }
           - { label: "Email field, label", name: "field_email_label", widget: "string" }
