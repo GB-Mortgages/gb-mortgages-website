@@ -1,6 +1,6 @@
 {# A heading with an optional accent part and a saffron full stop. #}
 {% macro heading(h, accentClass="font-serif-i font-normal tracking-normal text-[#4C6B55]") -%}
-{{ h.text | t | safe }}{% if h.accent %} <span class="{{ accentClass }}">{{ h.accent | t | safe }}</span>{% endif %}{% if h.full_stop %}<span class="text-[#F2B705]">.</span>{% endif %}
+{{ h.text | t | safe }}{% if h.accent %}{% if h.accent_new_line %}<br>{% else %} {% endif %}<span class="{{ accentClass }}">{{ h.accent | t | safe }}</span>{% endif %}{% if h.full_stop %}<span class="text-[#F2B705]">.</span>{% endif %}
 {%- endmacro %}
 
 {% macro eyebrow(text, color="text-[#4F5B53]") -%}
