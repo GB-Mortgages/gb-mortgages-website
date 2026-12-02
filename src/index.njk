@@ -251,6 +251,9 @@ permalink: /
           {%- endfor %}
         </ol>
       </div>
+      {%- if how.faq_link %}
+      <p class="mt-10 border-t border-[#D3CCBD] pt-6 text-base text-[#4F5B53]">{{ how.faq_prompt }} <a href="/faqs/" class="font-medium text-[#064530] underline decoration-[#F2B705] decoration-2 underline-offset-4 hover:text-[#4C6B55]">{{ how.faq_link }}</a>.</p>
+      {%- endif %}
     </div>
     {%- endif %}
   </div>
