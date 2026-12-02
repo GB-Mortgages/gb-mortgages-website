@@ -1,5 +1,5 @@
 {
-  "adviser_name": "Philippa Impey",
+  "adviser_name": "Philly Impey",
   "nav": [
     {
       "label": "Business owners",
@@ -21,6 +21,7 @@
   "header_button": "Talk to Philly",
   "fsp_number": "FSP1013396",
   "business_name": "GB Mortgages",
+  "postcode": "9300",
   "areas_served": [
     "Queenstown",
     "Arrowtown",
@@ -30,16 +31,15 @@
   ],
   "phone": "+64 27 424 5544",
   "tagline": "Your lending, sorted.",
+  "linkedin_url": "https://www.linkedin.com/in/philippa-impey-27647023/",
   "url": "https://www.gbmortgages.co.nz",
   "footer_legal": "GB Mortgages Limited (FSP1013399, NZBN 9429053746016) holds a Financial Advice Provider licence issued by the Financial Markets Authority. Financial adviser: Philippa Impey (FSP1013396). Lending is subject to lender criteria.",
   "location": "Queenstown, New Zealand",
+  "google_business_url": "",
   "seo_title": "Mortgage Adviser Queenstown | Business, Home and Investment Lending | GB Mortgages",
   "footer_blurb": "Over 15 years in banking across property and business lending. Now she looks after yours.",
+  "street_address": "45 Bay View Road, Kelvin Heights",
   "google_analytics_id": "G-2KWBNDLVNP",
   "seo_description": "Philly Impey is a Queenstown mortgage adviser with over 15 years in banking. Business, home and investment lending, planned together and taken to the right lender.",
-  "email": "philly@gbmortgages.co.nz",
-  "street_address": "45 Bay View Road, Kelvin Heights",
-  "postcode": "9300",
-  "linkedin_url": "https://www.linkedin.com/in/philippa-impey-27647023/",
-  "google_business_url": ""
+  "email": "philly@gbmortgages.co.nz"
 }
