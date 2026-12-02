@@ -16,6 +16,10 @@
     {
       "label": "About me",
       "link": "#about"
+    },
+    {
+      "label": "FAQs",
+      "link": "/faqs/"
     }
   ],
   "header_button": "Talk to Philly",
@@ -37,9 +41,9 @@
   "location": "Queenstown, New Zealand",
   "google_business_url": "",
   "seo_title": "Mortgage Adviser Queenstown | Business, Home and Investment Lending | GB Mortgages",
-  "footer_blurb": "Over 15 years in banking across property and business lending. Now she looks after yours.",
+  "footer_blurb": "Over 16 years in banking across property and business lending. Now she looks after yours.",
   "street_address": "45 Bay View Road, Kelvin Heights",
   "google_analytics_id": "G-2KWBNDLVNP",
-  "seo_description": "Philly Impey is a Queenstown mortgage adviser with over 15 years in banking. Business, home and investment lending, planned together and taken to the right lender.",
+  "seo_description": "Philly Impey is a Queenstown mortgage adviser with over 16 years in banking. Business, home and investment lending, planned together and taken to the right lender.",
   "email": "philly@gbmortgages.co.nz"
 }

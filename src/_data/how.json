@@ -16,7 +16,7 @@
     {
       "label": "Know how lenders think",
       "title": "I know what the lenders need and I am bold enough to push",
-      "text": "Over 15 years in banking taught me how lenders make decisions. I am quick at understanding complex financial positions, and I am experienced enough to know how to simplify it for lenders."
+      "text": "Over 16 years in banking taught me how lenders make decisions. I am quick at understanding complex financial positions, and I am experienced enough to know how to simplify it for lenders."
     },
     {
       "label": "In your corner",
@@ -50,5 +50,7 @@
       "title": "Staying across it",
       "text": "Reviews as your plans, rates and the market change. A fixed term ending, a new property, a growing business: your lending keeps up."
     }
-  ]
+  ],
+  "faq_prompt": "Have any questions about fees or timing?",
+  "faq_link": "Read the FAQs"
 }
