@@ -1,0 +1,11 @@
+{#- Shared header for the FAQ, disclosure and privacy pages. Expects `d` to be set by the page. -#}
+<section class="mx-auto max-w-[1440px] px-5 pb-12 pt-14 sm:px-10 lg:pt-20">
+  <a href="/" class="group inline-flex items-center gap-2 text-sm font-medium text-[#064530]"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="transition-transform group-hover:-translate-x-1" aria-hidden="true"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg> Back to home</a>
+  <div class="mt-10 max-w-5xl">
+    <p class="text-xs font-medium uppercase tracking-[0.22em] text-[#4C6B55]">{{ d.eyebrow }}</p>
+    <h1 class="mt-6 font-display text-4xl font-black leading-[1.02] tracking-[-0.03em] text-[#064530] sm:text-5xl sm:leading-[1] lg:text-6xl">{{ d.heading | t | safe }}{% if d.heading_accent %}<br><span class="font-serif-i font-normal tracking-normal text-[#4C6B55]">{{ d.heading_accent | t | safe }}</span>{% endif %}<span class="text-[#F2B705]">.</span></h1>
+    {%- if d.intro or d.last_updated %}
+    <p class="mt-8 max-w-2xl text-base leading-relaxed text-[#4F5B53] sm:text-lg">{{ d.intro | t | safe }}{% if d.last_updated %} Last updated {{ d.last_updated | t | safe }}.{% endif %}</p>
+    {%- endif %}
+  </div>
+</section>
