@@ -251,6 +251,7 @@ collections:
         fields:
           - { label: "Small label", name: "eyebrow", widget: "string" }
           - { label: "Heading (a yellow full stop is added)", name: "heading", widget: "text" }
+          - { label: "Second heading line (optional, shows in green italics on its own line)", name: "heading_accent", widget: "string", required: false }
           - { label: "Intro", name: "intro", widget: "text" }
           - { label: "Last updated", name: "last_updated", widget: "string", hint: "For example: 1 November 2026" }
           - { label: "Search engine description", name: "seo_description", widget: "text" }
@@ -273,6 +274,7 @@ collections:
         fields:
           - { label: "Small label", name: "eyebrow", widget: "string" }
           - { label: "Heading (a yellow full stop is added)", name: "heading", widget: "text" }
+          - { label: "Second heading line (optional, shows in green italics on its own line)", name: "heading_accent", widget: "string", required: false }
           - { label: "Intro", name: "intro", widget: "text" }
           - { label: "Last updated", name: "last_updated", widget: "string", hint: "For example: 1 November 2026" }
           - { label: "Search engine description", name: "seo_description", widget: "text" }
@@ -295,6 +297,7 @@ collections:
         fields:
           - { label: "Small label", name: "eyebrow", widget: "string" }
           - { label: "Heading (a yellow full stop is added)", name: "heading", widget: "text" }
+          - { label: "Second heading line (optional, shows in green italics on its own line)", name: "heading_accent", widget: "string", required: false }
           - { label: "Intro", name: "intro", widget: "text" }
           - { label: "Search engine title", name: "seo_title", widget: "string" }
           - { label: "Search engine description", name: "seo_description", widget: "text" }
