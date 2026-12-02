@@ -155,6 +155,8 @@ collections:
             fields:
               - { label: "Title", name: "title", widget: "string" }
               - { label: "Text", name: "text", widget: "text" }
+          - { label: "FAQ prompt (under the steps)", name: "faq_prompt", widget: "string", required: false }
+          - { label: "FAQ link text (leave empty to hide the line)", name: "faq_link", widget: "string", required: false }
 
       - label: "5. About me"
         name: "about"
