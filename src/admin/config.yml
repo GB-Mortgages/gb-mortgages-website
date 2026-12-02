@@ -80,6 +80,7 @@ collections:
             fields: &heading
               - { label: "Main text", name: "text", widget: "string" }
               - { label: "Accent text (shows in the green or italic style)", name: "accent", widget: "string", required: false }
+              - { label: "Start the accent text on a new line", name: "accent_new_line", widget: "boolean", default: false, required: false }
               - { label: "Yellow full stop at the end", name: "full_stop", widget: "boolean", default: true }
           - { label: "Intro", name: "intro", widget: "text" }
           - label: "Business owners card"
