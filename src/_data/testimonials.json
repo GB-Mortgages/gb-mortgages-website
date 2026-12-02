@@ -3,7 +3,8 @@
   "heading": {
     "text": "In your corner.",
     "accent": "In their words",
-    "full_stop": true
+    "full_stop": true,
+    "accent_new_line": true
   },
   "items": [
     {

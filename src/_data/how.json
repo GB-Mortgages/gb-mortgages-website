@@ -1,9 +1,10 @@
 {
   "eyebrow": "How I work",
   "heading": {
-    "text": "Genuine, so to trust. Sharp on the detail.",
+    "text": "Genuine enough to trust. Sharp on the detail.",
     "accent": "Bold enough to push for the best outcome",
-    "full_stop": true
+    "full_stop": true,
+    "accent_new_line": true
   },
   "intro": " ",
   "steps": [

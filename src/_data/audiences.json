@@ -3,7 +3,8 @@
   "heading": {
     "text": "You make the moves.",
     "accent": "I'll sort the lending",
-    "full_stop": true
+    "full_stop": true,
+    "accent_new_line": true
   },
   "intro": " ",
   "business": {

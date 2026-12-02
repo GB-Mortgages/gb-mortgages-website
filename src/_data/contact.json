@@ -2,11 +2,12 @@
   "heading": {
     "text": "Tell your story once.",
     "accent": "I'll take it from here",
-    "full_stop": true
+    "full_stop": true,
+    "accent_new_line": true
   },
   "field_name_placeholder": "First and last name",
   "field_name_label": "Your name",
-  "privacy_note": "Kept confidential. Read only by Philippa.",
+  "privacy_note": "Kept confidential. Read only by Philly.",
   "eyebrow": "Start here",
   "thank_you": "Thanks. I've got your message and I'll be in touch within one working day.",
   "field_email_placeholder": "you@example.com",
