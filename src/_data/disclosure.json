@@ -2,7 +2,7 @@
   "eyebrow": "Disclosure statement",
   "heading": "Important information about GB Mortgages",
   "intro": "You're entitled to know how we work and how we're paid before you decide to use our services. If anything isn't clear, ask us.",
-  "last_updated": "24 November 2026",
+  "last_updated": "3 December 2026",
   "seo_description": "GB Mortgages public disclosure statement: our licence, the advice we give, the lenders we may recommend, our fees and commissions, conflicts of interest and how to make a complaint.",
   "sections": [
     {
@@ -15,7 +15,7 @@
     },
     {
       "title": "Lenders we may recommend",
-      "body": "**Lenders we are currently accredited with**\n\n* **Banks:** ANZ, ASB, BNZ, Westpac, Kiwibank The Co-operative Bank, Heartland Bank, NBS\n* **Non-bank and specialist lenders:** ASAP Finance, Avanti Finance, Basecorp Finance, Bizcap, CFML, Cressida Capital, DBR, Finbase, First Mortgage Trust, Funding Partners, Liberty, Pallas Capital, Pepper Money, Plus Finance, Prospa, Southern Cross Partners, Unity, Vincent Capital, Xceda\n\n**Lenders to be confirmed** (accreditation in progress; we only recommend a lender once we are accredited with it)\n\n* **Banks:** TSB, SBS Bank, Bank of China, China Construction Bank, ICBC, AIA Go Home Loans\n* **Non-bank and specialist lenders:** Bluestone, Lendr, Pallas Capital, Resimac, ScotPac"
+      "body": "**Lenders we are currently accredited with**\n\n* **Banks:** ANZ, ASB, BNZ, The Co-operative Bank, Heartland Bank, NBS, Westpac\n* **Non-bank and specialist lenders:** ASAP Finance, Avanti Finance, Basecorp Finance, Bizcap, CFML, Cressida Capital, DBR, Finbase, First Mortgage Trust, Funding Partners, Liberty, Pallas Capital, Pepper Money, Plus Finance, Prospa, Simplify, Southern Cross Partners, The Lending People, Unity, Vincent Capital, Welcome, Xceda\n\n**Lenders to be confirmed** (accreditation in progress; we only recommend a lender once we are accredited with it)\n\n* **Banks:** Kiwibank, TSB, SBS Bank, Bank of China, China Construction Bank, ICBC, AIA Go Home Loans"
     },
     {
       "title": "Our fees",
@@ -31,7 +31,7 @@
     },
     {
       "title": "Conflicts of interest or other incentives",
-      "body": "Commission rates differ between lenders and loan types, which could be seen as creating an incentive to recommend one lender over another. We do not have volume targets or sales incentives with any lender. Our adviser previously worked at ASB and BNZ; she has no ongoing financial interest in either bank, and we recommend lenders based on your needs.\n\nOccasionally we refer clients to trusted partners, such as insurance advisers, lawyers, accountants and personal finance companies. Most of these arrangements involve no payment, but in some cases we may receive a referral fee. If so, we will tell you before you proceed."
+      "body": "Commission rates differ between lenders and loan types, which could be seen as creating an incentive to recommend one lender over another. We do not have volume targets or sales incentives with any lender. Our adviser previously worked at ASB and BNZ; she has no ongoing financial interest in either bank, and we recommend lenders based on your needs.\n\nOccasionally we refer clients to Tower Insurance for general insurance and to Generate for KiwiSaver. We may receive a referral fee from these partners. If we do, we will tell you what it is before you proceed. We also refer clients to lawyers and accountants when needed, and we do not receive any payment for those referrals."
     },
     {
       "title": "How we manage any conflicts of interest",
@@ -48,6 +48,10 @@
     {
       "title": "Our external complaints process",
       "body": "If we cannot resolve your complaint, or you would rather not use our internal process, you can contact our external dispute resolution scheme, FSCL. This service costs you nothing and is independent of us.\n\nOur FSCL membership number is 9784.\n\nYou can contact FSCL at:\n\n- Address: PO Box 5967, Wellington 6140\n- Phone: 0800 347 257\n- Email: complaints@fscl.org.nz\n- Website: www.fscl.org.nz"
+    },
+    {
+      "title": "Recording our meetings",
+      "body": "With your agreement, we record client meetings using Marloo, an AI note-taking tool built for financial advisers. It helps us keep accurate notes of what we discuss, and our adviser checks every note before it is saved to your file. We will ask your permission at the start of each meeting. You can say no, and it will not affect our service to you. Our Privacy Policy explains how recordings are stored and deleted."
     },
     {
       "title": "Professional indemnity insurance",

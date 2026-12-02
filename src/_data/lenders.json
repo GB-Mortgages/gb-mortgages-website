@@ -18,10 +18,6 @@
       "show": true
     },
     {
-      "show": true,
-      "name": "Kiwibank"
-    },
-    {
       "name": "Westpac",
       "logo": "",
       "show": true
@@ -32,12 +28,62 @@
       "show": true
     },
     {
+      "name": "Heartland Bank",
+      "logo": "",
+      "show": true
+    },
+    {
+      "name": "NBS",
+      "logo": "",
+      "show": true
+    },
+    {
+      "name": "ASAP Finance",
+      "logo": "",
+      "show": true
+    },
+    {
       "name": "Avanti Finance",
       "logo": "",
       "show": true
     },
     {
-      "name": "Basecorp",
+      "name": "Basecorp Finance",
+      "logo": "",
+      "show": true
+    },
+    {
+      "name": "Bizcap",
+      "logo": "",
+      "show": true
+    },
+    {
+      "name": "CFML",
+      "logo": "",
+      "show": true
+    },
+    {
+      "name": "Cressida Capital",
+      "logo": "",
+      "show": true
+    },
+    {
+      "name": "DBR",
+      "logo": "",
+      "show": true
+    },
+    {
+      "name": "Finbase",
+      "logo": "",
+      "show": true
+    },
+    {
+      "name": "First Mortgage Trust",
+      "logo": "",
+      "show": true
+    },
+    {
+      "name": "Funding Partners",
       "logo": "",
       "show": true
     },
@@ -47,7 +93,37 @@
       "show": true
     },
     {
+      "name": "Pallas Capital",
+      "logo": "",
+      "show": true
+    },
+    {
       "name": "Pepper Money",
+      "logo": "",
+      "show": true
+    },
+    {
+      "name": "Plus Finance",
+      "logo": "",
+      "show": true
+    },
+    {
+      "name": "Prospa",
+      "logo": "",
+      "show": true
+    },
+    {
+      "name": "Simplify",
+      "logo": "",
+      "show": true
+    },
+    {
+      "name": "Southern Cross Partners",
+      "logo": "",
+      "show": true
+    },
+    {
+      "name": "The Lending People",
       "logo": "",
       "show": true
     },
@@ -60,6 +136,21 @@
       "name": "Vincent Capital",
       "logo": "",
       "show": true
+    },
+    {
+      "name": "Welcome",
+      "logo": "",
+      "show": true
+    },
+    {
+      "name": "Xceda",
+      "logo": "",
+      "show": true
+    },
+    {
+      "name": "Kiwibank",
+      "logo": "",
+      "show": false
     }
   ]
 }
