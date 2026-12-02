@@ -1,26 +1,42 @@
+{%- set fhead = "text-xs font-semibold uppercase tracking-[0.2em] text-[#F2B705]" %}
+{%- set flink = "transition-colors hover:text-[#F2B705]" %}
 <footer class="bg-[#064530] text-[#F4F1EA]">
   <div class="mx-auto max-w-[1440px] px-5 pt-20 sm:px-10">
-    <div class="grid gap-12 border-b border-[#F4F1EA]/15 pb-16 md:grid-cols-12">
-      <div class="md:col-span-5">
+    <div class="grid gap-14 border-b border-[#F4F1EA]/15 pb-16 sm:grid-cols-2 lg:grid-cols-12 lg:gap-10">
+      <div class="sm:col-span-2 lg:col-span-4">
         <span class="inline-flex flex-col items-end"><img alt="{{ site.business_name }}" class="h-16 w-auto sm:h-20" src="/images/logo-main-light.png" width="700" height="227" loading="lazy"><span class="-mt-0.5 text-base font-medium leading-none tracking-wide text-[#F2B705] sm:text-lg">{{ site.tagline }}</span></span>
         <p class="mt-6 max-w-sm text-[#C9D2C9]">{{ site.footer_blurb | t | safe }}</p>
       </div>
-      <div class="md:col-span-3">
-        <p class="font-mono text-xs uppercase tracking-[0.2em] text-[#C9D2C9]">Contact</p>
-        <p class="mt-4"><a href="mailto:{{ site.email }}" class="hover:text-[#F2B705]">{{ site.email }}</a></p>
-        <p class="mt-1"><a href="tel:{{ site.phone | replace(' ', '') }}" class="hover:text-[#F2B705]">{{ site.phone }}</a></p>
-        <p class="mt-1 text-[#C9D2C9]">{{ site.location }}</p>
-        {%- if site.linkedin_url or site.google_business_url %}
-        <p class="mt-6 font-mono text-xs uppercase tracking-[0.2em] text-[#C9D2C9]">Find us online</p>
-        {%- if site.linkedin_url %}<p class="mt-4"><a href="{{ site.linkedin_url }}" target="_blank" rel="noopener" class="hover:text-[#F2B705]">LinkedIn</a></p>{% endif %}
-        {%- if site.google_business_url %}<p class="mt-1"><a href="{{ site.google_business_url }}" target="_blank" rel="noopener" class="hover:text-[#F2B705]">Google Business Profile</a></p>{% endif %}
-        {%- endif %}
-        <p class="mt-6"><a href="/faqs/" class="inline-block border-b border-[#F2B705] pb-0.5 text-sm transition-colors hover:text-[#F2B705]">FAQs</a></p>
-        <p class="mt-6"><a href="/disclosure/" class="inline-block border-b border-[#F2B705] pb-0.5 text-sm transition-colors hover:text-[#F2B705]">Disclosure statement</a></p>
-        <p class="mt-3"><a href="/privacy/" class="inline-block border-b border-[#F2B705] pb-0.5 text-sm transition-colors hover:text-[#F2B705]">Privacy policy</a></p>
+
+      <div class="lg:col-span-3">
+        <p class="{{ fhead }}">Contact</p>
+        <ul class="mt-5 space-y-3">
+          <li><a href="mailto:{{ site.email }}" class="{{ flink }}">{{ site.email }}</a></li>
+          <li><a href="tel:{{ site.phone | replace(' ', '') }}" class="{{ flink }}">{{ site.phone }}</a></li>
+          <li class="text-[#C9D2C9]">{{ site.location }}</li>
+        </ul>
       </div>
-      <div class="flex items-start md:col-span-4 md:justify-end">
-        <a href="#top" class="group inline-flex items-center gap-2 rounded-lg border border-[#F4F1EA]/25 px-4 py-2 text-sm transition-colors hover:border-[#F2B705] hover:text-[#F2B705]">Back to top <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="transition-transform group-hover:-translate-y-0.5" aria-hidden="true"><path d="m5 12 7-7 7 7"></path><path d="M12 19V5"></path></svg></a>
+
+      <div class="lg:col-span-2">
+        <p class="{{ fhead }}">Good to know</p>
+        <ul class="mt-5 space-y-3">
+          <li><a href="/faqs/" class="{{ flink }}">FAQs</a></li>
+          <li><a href="/disclosure/" class="{{ flink }}">Disclosure statement</a></li>
+          <li><a href="/privacy/" class="{{ flink }}">Privacy policy</a></li>
+        </ul>
+      </div>
+
+      <div class="flex flex-col gap-10 lg:col-span-3 lg:items-end">
+        {%- if site.linkedin_url or site.google_business_url %}
+        <div class="lg:w-full lg:max-w-[12rem]">
+          <p class="{{ fhead }}">Find us online</p>
+          <ul class="mt-5 space-y-3">
+            {%- if site.linkedin_url %}<li><a href="{{ site.linkedin_url }}" target="_blank" rel="noopener" class="{{ flink }}">LinkedIn</a></li>{% endif %}
+            {%- if site.google_business_url %}<li><a href="{{ site.google_business_url }}" target="_blank" rel="noopener" class="{{ flink }}">Google Business Profile</a></li>{% endif %}
+          </ul>
+        </div>
+        {%- endif %}
+        <a href="#top" class="group inline-flex items-center gap-2 self-start rounded-lg border border-[#F4F1EA]/25 px-4 py-2 text-sm transition-colors hover:border-[#F2B705] hover:text-[#F2B705] lg:self-end">Back to top <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="transition-transform group-hover:-translate-y-0.5" aria-hidden="true"><path d="m5 12 7-7 7 7"></path><path d="M12 19V5"></path></svg></a>
       </div>
     </div>
     <p class="py-8 text-xs leading-relaxed text-[#C9D2C9]">{{ site.footer_legal | t | safe }} © {{ "" | year }} {{ site.business_name }}.</p>
